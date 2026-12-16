@@ -1,1 +1,1 @@
-var index = {"Tags":{},"Specs":{"Users API":["specs/users_api.html"]}};
+var index = {"Tags":{"get":["specs/users_api.html"],"negative":["specs/users_api.html"],"post":["specs/users_api.html"],"smoke":["specs/users_api.html"],"users":["specs/users_api.html"]},"Specs":{"Users API":["specs/users_api.html"]}};
